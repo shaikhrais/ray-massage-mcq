@@ -1,0 +1,28 @@
+{
+  "teacher": {
+    "id": "teacher-ray",
+    "email": "itpro.mohammed@gmail.com",
+    "name": "Ray",
+    "salt": "84d509f22ecb4799797edd440b8420d7",
+    "hash": "5e0b20b322389e172c94822a5b2ff3a0cf9cb9f8ce3126f6369c07f40ad9c92c"
+  },
+  "class": {
+    "id": "quiz-class-1",
+    "name": "Massage Therapy Class",
+    "codeHash": "1a3592ddc6662f0b7e817365ecaa4202ca72e2d2cf5e97d832398f5d433b52d7"
+  },
+  "additionalTeachers": [
+    {
+      "id": "teacher-skhowal44",
+      "email": "skhowal44@gmail.com",
+      "name": "Skhowal44",
+      "salt": "f660c02f6ba6cf27aeb9753e46e80621",
+      "hash": "2a5d0c86b651b55212ebab100d795a1ec7006c13f3b366a34d02a777ae631c54",
+      "class": {
+        "id": "quiz-class-skhowal44",
+        "name": "Massage Therapy Class",
+        "codeHash": "1b97993a616e5aee1b63e8d92e8cde7c2b675d23446d467c12e6efef33961536"
+      }
+    }
+  ]
+}

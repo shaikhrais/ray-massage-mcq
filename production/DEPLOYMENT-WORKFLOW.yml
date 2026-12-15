@@ -1,0 +1,55 @@
+name: Deploy massage MCQ quiz
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'personal/massage-mcq-quiz/**'
+      - '.github/workflows/massage-mcq-quiz.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: massage-mcq-quiz-pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: personal/massage-mcq-quiz
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify RMT paper import and preserve existing exam data
+        run: node personal/massage-mcq-quiz/server/test-rmt-practice.mjs
+      - name: Ensure quiz Pages project exists
+        shell: bash
+        run: |
+          set -euo pipefail
+          node --input-type=module <<'JS'
+          const base = `https://api.cloudflare.com/client/v4/accounts/${process.env.CLOUDFLARE_ACCOUNT_ID}/pages/projects`;
+          const headers = {Authorization: `Bearer ${process.env.CLOUDFLARE_API_TOKEN}`, 'Content-Type':'application/json'};
+          const r = await fetch(base + '/ray-massage-mcq', {headers});
+          if (r.status === 404) {
+            const created = await fetch(base, {method:'POST',headers,body:JSON.stringify({name:'ray-massage-mcq',production_branch:'main'})});
+            if (!created.ok) throw Error(`Pages project creation failed: HTTP ${created.status}`);
+            console.log('Created ray-massage-mcq');
+          } else if (!r.ok) throw Error(`Pages access failed: HTTP ${r.status}`);
+          JS
+      - name: Prepare accounts database and build quiz
+        working-directory: personal/massage-mcq-quiz
+        run: |
+          node server/prepare-cloudflare.mjs
+          npm install --prefix "$RUNNER_TEMP/quiz-viewers" --no-save --ignore-scripts pdfjs-dist@5.6.205 mammoth@1.10.0
+          VIEWER_NODE_MODULES="$RUNNER_TEMP/quiz-viewers/node_modules" node server/build.mjs
+      - name: Deploy private password reset mail service
+        working-directory: personal/massage-mcq-quiz
+        run: npx --yes wrangler@4 deploy --config server/mailer.wrangler.json
+      - name: Deploy quiz and account API
+        working-directory: personal/massage-mcq-quiz
+        run: npx --yes wrangler@4 pages deploy dist --project-name ray-massage-mcq --branch main

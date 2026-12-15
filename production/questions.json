@@ -1,0 +1,1432 @@
+[
+  {
+    "id": 1,
+    "question": "Which bone is the only bony connection between the upper limb and the axial skeleton?",
+    "options": [
+      "Scapula",
+      "Clavicle",
+      "Humerus",
+      "Sternum"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 2,
+    "question": "Which bone forms the lateral side of the forearm in anatomical position?",
+    "options": [
+      "Ulna",
+      "Radius",
+      "Humerus",
+      "Scapula"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 3,
+    "question": "The glenoid cavity of the scapula articulates with the:",
+    "options": [
+      "Head of radius",
+      "Head of ulna",
+      "Head of humerus",
+      "Clavicle"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 4,
+    "question": "Which muscle is primarily responsible for shoulder abduction from approximately 15° to 90°?",
+    "options": [
+      "Supraspinatus",
+      "Deltoid",
+      "Teres major",
+      "Pectoralis major"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 5,
+    "question": "Which muscle initiates shoulder abduction during the first approximately 15°?",
+    "options": [
+      "Deltoid",
+      "Supraspinatus",
+      "Infraspinatus",
+      "Subscapularis"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 6,
+    "question": "Which muscle is a major elbow flexor?",
+    "options": [
+      "Triceps brachii",
+      "Biceps brachii",
+      "Anconeus",
+      "Extensor carpi radialis"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 7,
+    "question": "The primary action of triceps brachii is:",
+    "options": [
+      "Elbow flexion",
+      "Elbow extension",
+      "Wrist extension",
+      "Shoulder abduction"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 8,
+    "question": "Which muscle is a powerful supinator of the forearm?",
+    "options": [
+      "Biceps brachii",
+      "Pronator teres",
+      "Pronator quadratus",
+      "Flexor carpi ulnaris"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 9,
+    "question": "The rotator cuff consists of how many muscles?",
+    "options": [
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 10,
+    "question": "Which muscle is NOT part of the rotator cuff?",
+    "options": [
+      "Supraspinatus",
+      "Infraspinatus",
+      "Teres major",
+      "Subscapularis"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 11,
+    "question": "The “SITS” muscles include supraspinatus, infraspinatus, teres minor and:",
+    "options": [
+      "Teres major",
+      "Subscapularis",
+      "Serratus anterior",
+      "Subclavius"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 12,
+    "question": "The main action of infraspinatus is:",
+    "options": [
+      "Medial rotation of shoulder",
+      "Lateral rotation of shoulder",
+      "Elbow flexion",
+      "Shoulder adduction"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 13,
+    "question": "Subscapularis primarily produces:",
+    "options": [
+      "Lateral rotation",
+      "Medial rotation",
+      "Elbow extension",
+      "Wrist flexion"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 14,
+    "question": "Which muscle is primarily responsible for scapular protraction?",
+    "options": [
+      "Rhomboid major",
+      "Serratus anterior",
+      "Middle trapezius",
+      "Levator scapulae"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 15,
+    "question": "The rhomboid muscles primarily perform:",
+    "options": [
+      "Scapular protraction",
+      "Scapular retraction",
+      "Shoulder flexion",
+      "Elbow extension"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 16,
+    "question": "Which muscle elevates the scapula?",
+    "options": [
+      "Serratus anterior",
+      "Levator scapulae",
+      "Pectoralis major",
+      "Teres minor"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 17,
+    "question": "The latissimus dorsi primarily performs shoulder:",
+    "options": [
+      "Flexion, abduction and lateral rotation",
+      "Extension, adduction and medial rotation",
+      "Abduction and lateral rotation",
+      "Flexion and lateral rotation"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 18,
+    "question": "Which muscle is commonly called the “boxer's muscle” because of its role in scapular protraction?",
+    "options": [
+      "Rhomboid major",
+      "Serratus anterior",
+      "Trapezius",
+      "Latissimus dorsi"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 19,
+    "question": "The upper trapezius primarily contributes to:",
+    "options": [
+      "Scapular elevation",
+      "Scapular depression",
+      "Elbow flexion",
+      "Wrist extension"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 20,
+    "question": "Which muscle is primarily responsible for scapular depression?",
+    "options": [
+      "Upper trapezius",
+      "Levator scapulae",
+      "Lower trapezius",
+      "Supraspinatus"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 21,
+    "question": "The median nerve is formed from which cords of the brachial plexus?",
+    "options": [
+      "Posterior cord only",
+      "Medial cord only",
+      "Lateral and medial cords",
+      "Posterior and lateral cords"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 22,
+    "question": "Carpal tunnel syndrome most commonly involves compression of the:",
+    "options": [
+      "Ulnar nerve",
+      "Radial nerve",
+      "Median nerve",
+      "Musculocutaneous nerve"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 23,
+    "question": "Which digits are most commonly affected by median nerve compression at the carpal tunnel?",
+    "options": [
+      "Little finger only",
+      "Ring and little fingers",
+      "Thumb, index, middle and radial half of ring finger",
+      "Entire hand"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 24,
+    "question": "The ulnar nerve passes posterior to the:",
+    "options": [
+      "Lateral epicondyle",
+      "Medial epicondyle",
+      "Radial head",
+      "Olecranon only"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 25,
+    "question": "Injury to the ulnar nerve may produce:",
+    "options": [
+      "Wrist drop",
+      "Clawing of the ring and little fingers",
+      "Loss of shoulder abduction",
+      "Loss of elbow flexion"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 26,
+    "question": "The radial nerve primarily supplies the muscles responsible for:",
+    "options": [
+      "Flexion of wrist and fingers",
+      "Extension of elbow, wrist and fingers",
+      "Shoulder abduction",
+      "Finger opposition only"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 27,
+    "question": "A classic clinical sign of radial nerve palsy is:",
+    "options": [
+      "Claw hand",
+      "Wrist drop",
+      "Ape hand",
+      "Winged scapula"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 28,
+    "question": "Which nerve supplies the thenar muscles responsible for thumb opposition?",
+    "options": [
+      "Ulnar nerve",
+      "Median nerve",
+      "Radial nerve",
+      "Axillary nerve"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 29,
+    "question": "Which nerve supplies most intrinsic muscles of the hand?",
+    "options": [
+      "Median nerve",
+      "Radial nerve",
+      "Ulnar nerve",
+      "Axillary nerve"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 30,
+    "question": "A client has difficulty extending the wrist after a radial nerve injury. Which condition is most likely?",
+    "options": [
+      "Wrist drop",
+      "Claw hand",
+      "Frozen shoulder",
+      "Carpal tunnel syndrome"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 31,
+    "question": "What is the correct order of the brachial plexus?",
+    "options": [
+      "Roots → trunks → divisions → cords → branches",
+      "Roots → cords → trunks → divisions → branches",
+      "Trunks → roots → cords → divisions → branches",
+      "Divisions → roots → trunks → cords → branches"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 32,
+    "question": "The roots of the brachial plexus are formed by:",
+    "options": [
+      "C1–C4",
+      "C5–T1",
+      "T1–T5",
+      "C3–C7"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 33,
+    "question": "The upper trunk of the brachial plexus is formed by:",
+    "options": [
+      "C5 and C6",
+      "C7 only",
+      "C8 and T1",
+      "C4 and C5"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 34,
+    "question": "The lower trunk is formed by:",
+    "options": [
+      "C5–C6",
+      "C6–C7",
+      "C7–C8",
+      "C8–T1"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": 35,
+    "question": "The musculocutaneous nerve primarily supplies muscles involved in:",
+    "options": [
+      "Elbow flexion",
+      "Wrist extension",
+      "Finger extension",
+      "Scapular elevation"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 36,
+    "question": "Which cranial nerve is responsible for smell?",
+    "options": [
+      "CN I",
+      "CN II",
+      "CN V",
+      "CN VII"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 37,
+    "question": "Which cranial nerve is responsible for vision?",
+    "options": [
+      "CN I",
+      "CN II",
+      "CN III",
+      "CN VIII"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 38,
+    "question": "Which cranial nerve is responsible for facial expression?",
+    "options": [
+      "CN V",
+      "CN VII",
+      "CN IX",
+      "CN XII"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 39,
+    "question": "The trigeminal nerve is cranial nerve:",
+    "options": [
+      "V",
+      "VII",
+      "VIII",
+      "X"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 40,
+    "question": "The vagus nerve is cranial nerve:",
+    "options": [
+      "VII",
+      "VIII",
+      "X",
+      "XII"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 41,
+    "question": "Flexion and extension generally occur in which plane?",
+    "options": [
+      "Transverse",
+      "Sagittal",
+      "Frontal",
+      "Oblique"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 42,
+    "question": "Abduction and adduction generally occur in the:",
+    "options": [
+      "Sagittal plane",
+      "Transverse plane",
+      "Frontal plane",
+      "Horizontal plane"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 43,
+    "question": "Rotation of the shoulder generally occurs in the:",
+    "options": [
+      "Sagittal plane",
+      "Frontal plane",
+      "Transverse plane",
+      "Coronal plane"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 44,
+    "question": "Depression and elevation of the mandible primarily occur in the:",
+    "options": [
+      "Sagittal plane",
+      "Frontal plane",
+      "Transverse plane",
+      "Oblique plane"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 45,
+    "question": "Which movement occurs primarily in the frontal plane?",
+    "options": [
+      "Elbow flexion",
+      "Shoulder abduction",
+      "Forearm supination",
+      "Trunk rotation"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 46,
+    "question": "Normal elbow flexion is approximately:",
+    "options": [
+      "30°",
+      "60°",
+      "90°",
+      "145°"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": 47,
+    "question": "Normal shoulder flexion is approximately:",
+    "options": [
+      "90°",
+      "120°",
+      "180°",
+      "45°"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 48,
+    "question": "Normal shoulder abduction is approximately:",
+    "options": [
+      "45°",
+      "90°",
+      "120°",
+      "180°"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": 49,
+    "question": "Which movement brings the thumb across the palm toward the fingers?",
+    "options": [
+      "Extension",
+      "Opposition",
+      "Abduction",
+      "Retraction"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 50,
+    "question": "Circumduction is best described as:",
+    "options": [
+      "Pure rotation around one axis",
+      "A combination of flexion, extension, abduction and adduction",
+      "Only flexion and extension",
+      "Only abduction and adduction"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 51,
+    "question": "An isometric contraction occurs when a muscle:",
+    "options": [
+      "Shortens while producing force",
+      "Lengthens while producing force",
+      "Produces force without significant change in length",
+      "Completely relaxes"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 52,
+    "question": "An isotonic contraction involves:",
+    "options": [
+      "No muscle tension",
+      "Muscle tension with movement and change in muscle length",
+      "No joint movement",
+      "Only passive movement"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 53,
+    "question": "During a biceps curl while lifting the weight, the biceps primarily performs a:",
+    "options": [
+      "Concentric contraction",
+      "Eccentric contraction",
+      "Isometric contraction",
+      "Passive contraction"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 54,
+    "question": "During controlled lowering of a dumbbell during a biceps curl, the biceps performs a:",
+    "options": [
+      "Concentric contraction",
+      "Eccentric contraction",
+      "Isometric contraction",
+      "Passive stretch"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 55,
+    "question": "A static stretch generally involves:",
+    "options": [
+      "Rapid bouncing",
+      "Holding a muscle in a lengthened position",
+      "Strong resisted contraction only",
+      "Joint immobilization"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 56,
+    "question": "Which technique is generally characterized by long, gliding strokes?",
+    "options": [
+      "Petrissage",
+      "Effleurage",
+      "Tapotement",
+      "Friction"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 57,
+    "question": "Petrissage primarily involves:",
+    "options": [
+      "Kneading and lifting soft tissue",
+      "Rapid tapping only",
+      "Joint manipulation",
+      "Ice application"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 58,
+    "question": "Tapotement is best described as:",
+    "options": [
+      "Long gliding strokes",
+      "Rhythmic percussion techniques",
+      "Static stretching",
+      "Compression with ice"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 59,
+    "question": "Friction massage generally involves:",
+    "options": [
+      "Light, broad gliding",
+      "Focused movement applied to tissues",
+      "Passive joint movement only",
+      "Hydrotherapy"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 60,
+    "question": "Swedish massage traditionally includes:",
+    "options": [
+      "Effleurage, petrissage, friction, tapotement and vibration",
+      "Only stretching",
+      "Only joint manipulation",
+      "Only trigger-point therapy"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 61,
+    "question": "Which is an example of a non-Swedish massage technique/system?",
+    "options": [
+      "Shiatsu",
+      "Effleurage",
+      "Petrissage",
+      "Tapotement"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 62,
+    "question": "Shiatsu traditionally originates from:",
+    "options": [
+      "Japan",
+      "Sweden",
+      "Canada",
+      "Greece"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 63,
+    "question": "Thai massage commonly incorporates:",
+    "options": [
+      "Passive stretching and compression",
+      "Only superficial stroking",
+      "Only ice massage",
+      "Only vibration"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 64,
+    "question": "Deep tissue massage generally uses:",
+    "options": [
+      "Only very light superficial strokes",
+      "More focused pressure to deeper tissues",
+      "No contact with muscle tissue",
+      "Only passive ROM"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 65,
+    "question": "Hydrotherapy refers to the therapeutic use of:",
+    "options": [
+      "Heat only",
+      "Water",
+      "Electricity only",
+      "Massage oil"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 66,
+    "question": "Cold application generally causes:",
+    "options": [
+      "Vasoconstriction initially",
+      "Immediate vasodilation only",
+      "Increased tissue temperature",
+      "Increased bleeding"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 67,
+    "question": "Heat application generally causes:",
+    "options": [
+      "Vasoconstriction",
+      "Vasodilation",
+      "Decreased blood flow",
+      "Tissue cooling"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 68,
+    "question": "Which hydrotherapy modality uses water jets to provide pressure and stimulation?",
+    "options": [
+      "Whirlpool",
+      "Ice pack",
+      "Hot pack",
+      "Paraffin wax"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 69,
+    "question": "A major physiological effect of local heat is:",
+    "options": [
+      "Decreased tissue extensibility",
+      "Increased tissue extensibility",
+      "Immediate nerve destruction",
+      "Reduced circulation"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 70,
+    "question": "A contraindication requiring caution with heat application is:",
+    "options": [
+      "Normal skin sensation",
+      "Impaired thermal sensation",
+      "Normal circulation",
+      "Healthy skin"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 71,
+    "question": "The levator scapulae primarily elevates the:",
+    "options": [
+      "Humerus",
+      "Scapula",
+      "Radius",
+      "Clavicle only"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 72,
+    "question": "Bilateral contraction of levator scapulae can contribute to:",
+    "options": [
+      "Cervical extension",
+      "Cervical flexion",
+      "Elbow extension",
+      "Shoulder abduction"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 73,
+    "question": "A useful stretch for levator scapulae commonly involves:",
+    "options": [
+      "Cervical rotation away with flexion",
+      "Cervical extension with rotation toward the same side",
+      "Shoulder abduction only",
+      "Elbow flexion"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 74,
+    "question": "The sternocleidomastoid attaches inferiorly to the:",
+    "options": [
+      "Scapula",
+      "Clavicle and sternum",
+      "Humerus",
+      "First rib only"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 75,
+    "question": "Unilateral SCM contraction generally produces:",
+    "options": [
+      "Rotation of the head to the opposite side",
+      "Rotation toward the same side only",
+      "Shoulder extension",
+      "Scapular depression"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 76,
+    "question": "Quadratus lumborum is located primarily in the:",
+    "options": [
+      "Neck",
+      "Thorax",
+      "Posterior abdominal/lumbar region",
+      "Forearm"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 77,
+    "question": "One important action of quadratus lumborum is:",
+    "options": [
+      "Lateral flexion of the trunk",
+      "Elbow extension",
+      "Shoulder abduction",
+      "Wrist flexion"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 78,
+    "question": "The latissimus dorsi inserts primarily on the:",
+    "options": [
+      "Greater tubercle of humerus",
+      "Intertubercular groove of humerus",
+      "Olecranon",
+      "Acromion"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 79,
+    "question": "The rhomboids are located between the:",
+    "options": [
+      "Scapula and humerus",
+      "Vertebral column and scapula",
+      "Clavicle and sternum",
+      "Humerus and radius"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 80,
+    "question": "The suboccipital muscles are located in the region:",
+    "options": [
+      "Between the pelvis and sacrum",
+      "At the base of the skull and upper cervical spine",
+      "Around the elbow",
+      "Around the knee"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 81,
+    "question": "The coronal suture separates the:",
+    "options": [
+      "Two parietal bones",
+      "Frontal and parietal bones",
+      "Occipital and parietal bones",
+      "Temporal and occipital bones"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 82,
+    "question": "The sagittal suture is located between the:",
+    "options": [
+      "Frontal and parietal bones",
+      "Two parietal bones",
+      "Two temporal bones",
+      "Parietal and occipital bones"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 83,
+    "question": "The lambdoid suture separates the:",
+    "options": [
+      "Frontal and parietal bones",
+      "Two parietal bones",
+      "Parietal and occipital bones",
+      "Temporal and sphenoid bones"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 84,
+    "question": "Bregma is located at the junction of the:",
+    "options": [
+      "Sagittal and coronal sutures",
+      "Sagittal and lambdoid sutures",
+      "Coronal and squamous sutures",
+      "Lambdoid and squamous sutures"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 85,
+    "question": "Lambda is located at the junction of the:",
+    "options": [
+      "Coronal and sagittal sutures",
+      "Sagittal and lambdoid sutures",
+      "Coronal and squamous sutures",
+      "Frontal and nasal sutures"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 86,
+    "question": "A frozen shoulder is also known as:",
+    "options": [
+      "Rheumatoid arthritis",
+      "Adhesive capsulitis",
+      "Carpal tunnel syndrome",
+      "Tennis elbow"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 87,
+    "question": "A typical feature of adhesive capsulitis is:",
+    "options": [
+      "Increased shoulder ROM",
+      "Marked restriction of shoulder ROM",
+      "Isolated wrist pain",
+      "Increased elbow ROM"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 88,
+    "question": "Which shoulder movement is often particularly restricted in frozen shoulder?",
+    "options": [
+      "External rotation",
+      "Finger flexion",
+      "Wrist extension",
+      "Elbow flexion"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 89,
+    "question": "Thoracic outlet syndrome involves compression of structures passing between the:",
+    "options": [
+      "Skull and mandible",
+      "Cervical region and upper limb",
+      "Pelvis and femur",
+      "Knee and ankle"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 90,
+    "question": "Which structure can be compressed in thoracic outlet syndrome?",
+    "options": [
+      "Brachial plexus",
+      "Sciatic nerve",
+      "Femoral nerve",
+      "Tibial nerve only"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 91,
+    "question": "Which part of the trapezius primarily retracts the scapula?",
+    "options": [
+      "Upper fibers",
+      "Middle fibers",
+      "Lower fibers",
+      "All fibers equally"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 92,
+    "question": "The lower trapezius primarily assists with:",
+    "options": [
+      "Scapular depression and upward rotation",
+      "Elbow flexion",
+      "Wrist extension",
+      "Finger opposition"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 93,
+    "question": "Weakness of serratus anterior may result in:",
+    "options": [
+      "Wrist drop",
+      "Winged scapula",
+      "Claw hand",
+      "Foot drop"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 94,
+    "question": "Which rotator cuff muscle is most commonly associated with shoulder impingement?",
+    "options": [
+      "Supraspinatus",
+      "Teres major",
+      "Subscapularis",
+      "Rhomboid major"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 95,
+    "question": "The primary function of the rotator cuff is to:",
+    "options": [
+      "Stabilize the glenohumeral joint",
+      "Extend the elbow",
+      "Stabilize the wrist",
+      "Flex the fingers"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 96,
+    "question": "A 45-year-old client reports numbness and tingling in the thumb, index and middle fingers. Symptoms are worse at night. Which condition is MOST likely?",
+    "options": [
+      "Ulnar nerve lesion",
+      "Carpal tunnel syndrome",
+      "Radial nerve palsy",
+      "Thoracic outlet syndrome"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 97,
+    "question": "A client presents with difficulty extending the wrist following an injury to the posterior arm. The hand hangs in a flexed position when the arm is relaxed. What is the MOST likely finding?",
+    "options": [
+      "Claw hand",
+      "Wrist drop",
+      "Ape hand",
+      "Winged scapula"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 98,
+    "question": "An RMT assesses a client with shoulder pain and significant restriction of both active and passive shoulder ROM, particularly external rotation. Which condition is MOST consistent with these findings?",
+    "options": [
+      "Carpal tunnel syndrome",
+      "Adhesive capsulitis",
+      "Ulnar nerve lesion",
+      "Lateral epicondylitis"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 99,
+    "question": "During assessment, an RMT observes prominent medial borders of the scapulae when the client pushes against a wall. Which muscle weakness is MOST likely?",
+    "options": [
+      "Rhomboid major",
+      "Serratus anterior",
+      "Pectoralis major",
+      "Teres major"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 100,
+    "question": "A client reports upper-limb paresthesia that becomes worse when the arm is elevated. The RMT suspects compression involving the brachial plexus in the region between the neck and upper limb. Which condition should be considered?",
+    "options": [
+      "Frozen shoulder",
+      "Thoracic outlet syndrome",
+      "Carpal tunnel syndrome",
+      "De Quervain tenosynovitis"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 101,
+    "question": "Lateral epicondylitis is commonly known as:",
+    "options": [
+      "Golfer's elbow",
+      "Tennis elbow",
+      "Nursemaid's elbow",
+      "Thrower's elbow"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 102,
+    "question": "Lateral epicondylitis most commonly involves the:",
+    "options": [
+      "Common wrist extensor tendon",
+      "Common wrist flexor tendon",
+      "Biceps tendon",
+      "Triceps tendon"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 103,
+    "question": "Which muscle is commonly implicated in lateral epicondylitis?",
+    "options": [
+      "Extensor carpi radialis brevis",
+      "Flexor carpi ulnaris",
+      "Pronator quadratus",
+      "Palmaris longus"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 104,
+    "question": "A client with lateral epicondylitis is most likely to experience pain with:",
+    "options": [
+      "Resisted wrist extension",
+      "Resisted wrist flexion only",
+      "Passive elbow flexion only",
+      "Finger opposition"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 105,
+    "question": "Medial epicondylitis is commonly called:",
+    "options": [
+      "Tennis elbow",
+      "Golfer's elbow",
+      "Trigger finger",
+      "Nursemaid's elbow"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 106,
+    "question": "Medial epicondylitis primarily involves the:",
+    "options": [
+      "Common wrist extensor tendon",
+      "Common wrist flexor-pronator tendon",
+      "Biceps tendon",
+      "Triceps tendon"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 107,
+    "question": "Which activity may aggravate medial epicondylitis?",
+    "options": [
+      "Repetitive wrist flexion and forearm pronation",
+      "Repetitive wrist extension only",
+      "Shoulder abduction",
+      "Finger extension only"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 108,
+    "question": "Pronator teres syndrome is caused by compression of the:",
+    "options": [
+      "Radial nerve",
+      "Ulnar nerve",
+      "Median nerve",
+      "Axillary nerve"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 109,
+    "question": "The median nerve may become compressed as it passes between the two heads of the:",
+    "options": [
+      "Pronator teres",
+      "Supinator",
+      "Biceps brachii",
+      "Flexor carpi ulnaris"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 110,
+    "question": "Pronator teres syndrome may cause sensory symptoms primarily in the:",
+    "options": [
+      "Medial forearm and little finger",
+      "Median nerve distribution of the hand",
+      "Entire posterior arm",
+      "Dorsal little finger only"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 111,
+    "question": "Supinator syndrome involves compression of a branch of the:",
+    "options": [
+      "Median nerve",
+      "Ulnar nerve",
+      "Radial nerve",
+      "Musculocutaneous nerve"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 112,
+    "question": "The nerve branch commonly involved in supinator syndrome is the:",
+    "options": [
+      "Anterior interosseous nerve",
+      "Posterior interosseous nerve",
+      "Medial cutaneous nerve of forearm",
+      "Palmar cutaneous branch of median nerve"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 113,
+    "question": "The posterior interosseous nerve passes through the:",
+    "options": [
+      "Pronator teres",
+      "Supinator",
+      "Cubital tunnel",
+      "Carpal tunnel"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 114,
+    "question": "De Quervain's tenosynovitis primarily affects tendons located at the:",
+    "options": [
+      "Medial elbow",
+      "Lateral elbow",
+      "Radial side of the wrist",
+      "Ulnar side of the wrist"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 115,
+    "question": "Which two tendons are classically involved in De Quervain's tenosynovitis?",
+    "options": [
+      "EPL and EIP",
+      "APL and EPB",
+      "FCR and FCU",
+      "ECRL and ECRB"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 116,
+    "question": "Guyon's canal syndrome involves compression of the:",
+    "options": [
+      "Median nerve at the wrist",
+      "Radial nerve at the elbow",
+      "Ulnar nerve at the wrist",
+      "Musculocutaneous nerve at the arm"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 117,
+    "question": "Cubital tunnel syndrome most commonly involves compression of the:",
+    "options": [
+      "Median nerve at the elbow",
+      "Ulnar nerve at the elbow",
+      "Radial nerve at the wrist",
+      "Axillary nerve at the shoulder"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 118,
+    "question": "Froment's sign is used to assess dysfunction of the:",
+    "options": [
+      "Median nerve",
+      "Radial nerve",
+      "Ulnar nerve",
+      "Axillary nerve"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 119,
+    "question": "A positive Froment's sign indicates weakness of the:",
+    "options": [
+      "Adductor pollicis",
+      "Abductor pollicis brevis",
+      "Extensor pollicis longus",
+      "Flexor pollicis longus"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 120,
+    "question": "Which structure can be compressed in upper-limb thoracic outlet syndrome?",
+    "options": [
+      "Brachial plexus and/or subclavian vessels",
+      "Sciatic nerve",
+      "Femoral nerve",
+      "Tibial nerve"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 121,
+    "question": "Anterior scalene syndrome is most commonly associated with compression of the:",
+    "options": [
+      "Brachial plexus and/or subclavian artery & vein",
+      "Brachial plexus and/or subclavian artery",
+      "Brachial plexus and/or subclavian artery/ and /or Subclavian vein",
+      "Ulnar nerve at the elbow"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 122,
+    "question": "The brachial plexus and subclavian artery pass between the:",
+    "options": [
+      "Anterior and middle scalene muscles",
+      "Middle and posterior scalene muscles",
+      "SCM and trapezius",
+      "Pectoralis major and minor"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 123,
+    "question": "Which test position may increase symptoms in anterior scalene syndrome by narrowing the interscalene space?",
+    "options": [
+      "Shoulder depression",
+      "Elbow flexion",
+      "Wrist extension only",
+      "Hip flexion"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 124,
+    "question": "Costoclavicular syndrome involves compression of neurovascular structures between the:",
+    "options": [
+      "First rib and clavicle",
+      "Scapula and humerus",
+      "Sternum and second rib",
+      "Humerus and radius"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 125,
+    "question": "Which structure is particularly important in the costoclavicular space?",
+    "options": [
+      "Brachial plexus and subclavian vessels",
+      "Sciatic nerve",
+      "Femoral nerve",
+      "Median nerve at the carpal tunnel"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 126,
+    "question": "Pectoralis minor syndrome may involve compression of the brachial plexus and/or axillary vessels beneath the:",
+    "options": [
+      "Pectoralis major",
+      "Pectoralis minor",
+      "Serratus anterior",
+      "Subscapularis"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 127,
+    "question": "Which posture may contribute to pectoralis minor syndrome?",
+    "options": [
+      "Excessive scapular retraction",
+      "Forward shoulder posture with scapular protraction/anterior tilt",
+      "Excessive lumbar extension",
+      "Neutral shoulder posture"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 128,
+    "question": "ULTT stands for:",
+    "options": [
+      "Upper Limb Tension Test",
+      "Upper Limb Traction Technique",
+      "Upper Limb Tissue Test",
+      "Upper Limb Tendon Test"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 129,
+    "question": "The Upper Limb Tension Tests are primarily used to assess:",
+    "options": [
+      "Neural mechanosensitivity of the upper limb",
+      "Bone density",
+      "Muscle hypertrophy",
+      "Joint cartilage thickness"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 130,
+    "question": "A client reports tingling and heaviness in the arm that increases with prolonged forward-shoulder posture. Symptoms are reproduced when the shoulder is positioned in abduction and external rotation with appropriate neural loading. Which condition should an RMT consider?",
+    "options": [
+      "Pectoralis minor syndrome/TOS",
+      "De Quervain's tenosynovitis",
+      "Lateral epicondylitis",
+      "Cubital tunnel syndrome"
+    ],
+    "answer": "A"
+  }
+]

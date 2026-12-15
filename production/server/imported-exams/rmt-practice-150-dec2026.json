@@ -1,0 +1,2108 @@
+{
+  "id": "rmt-practice-150-dec2026",
+  "title": "RMT Practice Paper · 150 Questions",
+  "section": "RMT Practice",
+  "source_title": "RMT_Practice_Exam_Answers_and_Explanations.docx",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which term describes the cause or origin of a disease?",
+      "options": [
+        "Symptomatology",
+        "Etiology",
+        "Prognosis",
+        "Pathogenesis"
+      ],
+      "answer": "B",
+      "explanation": "Etiology is the cause or origin of a disease. Pathogenesis describes the process by which the disease develops.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 2,
+      "question": "Which type of bone is the lunate?",
+      "options": [
+        "Short bone",
+        "Flat bone",
+        "Long bone",
+        "Sesamoid bone"
+      ],
+      "answer": "A",
+      "explanation": "The lunate is one of the small carpal bones in the wrist. It is classified as a short bone.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 3,
+      "question": "Which of the following is NOT a carpal bone?",
+      "options": [
+        "Triquetrum",
+        "Lunate",
+        "Scaphoid",
+        "Cuboid"
+      ],
+      "answer": "D",
+      "explanation": "The cuboid is a tarsal bone on the outer side of the foot. The triquetrum, lunate and scaphoid are wrist bones.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 4,
+      "question": "Which structure belongs to the axial skeleton?",
+      "options": [
+        "Sacrum",
+        "Humerus",
+        "Iliac crest",
+        "Scapula"
+      ],
+      "answer": "A",
+      "explanation": "The sacrum is formed by fused vertebrae at the base of the spine. The vertebral column is part of the axial skeleton.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 5,
+      "question": "Which structure belongs to the appendicular skeleton?",
+      "options": [
+        "Sternum",
+        "Occipital bone",
+        "Scapula",
+        "Sacrum"
+      ],
+      "answer": "C",
+      "explanation": "The scapula is part of the shoulder girdle, which connects the upper limb to the trunk. The limb girdles belong to the appendicular skeleton.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 6,
+      "question": "Which humeral landmark receives the insertion of teres minor?",
+      "options": [
+        "Medial epicondyle",
+        "Deltoid tuberosity",
+        "Lesser tubercle",
+        "Greater tubercle"
+      ],
+      "answer": "D",
+      "explanation": "Teres minor inserts on the inferior facet of the greater tubercle of the humerus.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 7,
+      "question": "Which muscle flexes the wrist and produces ulnar deviation?",
+      "options": [
+        "Extensor digitorum",
+        "Flexor carpi radialis",
+        "Flexor carpi ulnaris",
+        "Extensor carpi radialis brevis"
+      ],
+      "answer": "C",
+      "explanation": "Flexor carpi ulnaris bends the wrist and pulls the hand toward the little-finger side, producing ulnar deviation.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 8,
+      "question": "Which action is associated with extensor carpi radialis brevis?",
+      "options": [
+        "Wrist flexion and ulnar deviation",
+        "Finger flexion and pronation",
+        "Elbow extension and supination",
+        "Wrist extension and radial deviation"
+      ],
+      "answer": "D",
+      "explanation": "Extensor carpi radialis brevis extends the wrist and assists radial deviation, which moves the hand toward the thumb side.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 9,
+      "question": "Which pair of actions is performed by gastrocnemius?",
+      "options": [
+        "Ankle inversion and hip extension",
+        "Ankle plantarflexion and knee flexion",
+        "Ankle dorsiflexion and knee extension",
+        "Knee extension and ankle plantarflexion"
+      ],
+      "answer": "B",
+      "explanation": "Gastrocnemius crosses behind both the knee and ankle. It points the foot downward and assists knee flexion.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 10,
+      "question": "Which muscle is emphasized during a calf stretch performed with the knee bent?",
+      "options": [
+        "Soleus",
+        "Extensor hallucis longus",
+        "Gastrocnemius",
+        "Tibialis anterior"
+      ],
+      "answer": "A",
+      "explanation": "Bending the knee slackens gastrocnemius. The soleus crosses only the ankle, so the bent-knee calf stretch emphasizes it.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 11,
+      "question": "Which muscle is an elbow flexor regardless of forearm position?",
+      "options": [
+        "Triceps brachii",
+        "Extensor carpi ulnaris",
+        "Anconeus",
+        "Brachialis"
+      ],
+      "answer": "D",
+      "explanation": "Brachialis attaches to the ulna and flexes the elbow with the forearm pronated, supinated or in neutral.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 12,
+      "question": "Which muscle contributes to opening the jaw?",
+      "options": [
+        "Masseter",
+        "Temporalis",
+        "Medial pterygoid",
+        "Lateral pterygoid"
+      ],
+      "answer": "D",
+      "explanation": "The lateral pterygoid helps draw the mandibular condyle forward as the jaw opens. The muscles under the chin also assist jaw depression.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 13,
+      "question": "What movement occurs when the mouth opens?",
+      "options": [
+        "Cervical retraction",
+        "Mandibular depression",
+        "Mandibular elevation",
+        "Scapular depression"
+      ],
+      "answer": "B",
+      "explanation": "The mandible moves downward during mouth opening. This movement is called mandibular depression.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 14,
+      "question": "Which cranial nerve supplies the muscles of mastication?",
+      "options": [
+        "Vagus (X)",
+        "Hypoglossal (XII)",
+        "Trigeminal (V)",
+        "Facial (VII)"
+      ],
+      "answer": "C",
+      "explanation": "The mandibular division of the trigeminal nerve, V3, supplies the chewing muscles, including the masseter and temporalis.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 15,
+      "question": "Which cranial nerve is associated with hearing and balance?",
+      "options": [
+        "Oculomotor (III)",
+        "Olfactory (I)",
+        "Vestibulocochlear (VIII)",
+        "Accessory (XI)"
+      ],
+      "answer": "C",
+      "explanation": "The cochlear part of cranial nerve VIII carries hearing information. Its vestibular part carries balance information.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 16,
+      "question": "Which cranial nerve controls most extraocular movements and eyelid elevation?",
+      "options": [
+        "Oculomotor (III)",
+        "Glossopharyngeal (IX)",
+        "Trigeminal (V)",
+        "Vestibulocochlear (VIII)"
+      ],
+      "answer": "A",
+      "explanation": "Cranial nerve III supplies most eye-movement muscles and the levator palpebrae superioris, which lifts the upper eyelid.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 17,
+      "question": "Which brain region is most directly associated with coordination of voluntary movement?",
+      "options": [
+        "Hypothalamus",
+        "Medulla oblongata",
+        "Occipital lobe",
+        "Cerebellum"
+      ],
+      "answer": "D",
+      "explanation": "The cerebellum helps time and coordinate voluntary movements. It also contributes to balance and motor learning.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 18,
+      "question": "Which cerebral lobe is primarily responsible for visual processing?",
+      "options": [
+        "Frontal",
+        "Parietal",
+        "Temporal",
+        "Occipital"
+      ],
+      "answer": "D",
+      "explanation": "The primary visual cortex is in the occipital lobe at the back of the brain.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 19,
+      "question": "Which receptors detect potentially damaging stimuli associated with pain?",
+      "options": [
+        "Osmoreceptors",
+        "Nociceptors",
+        "Chemoreceptors for taste",
+        "Photoreceptors"
+      ],
+      "answer": "B",
+      "explanation": "Nociceptors detect potentially damaging mechanical, thermal or chemical stimuli and carry that information toward the central nervous system.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 20,
+      "question": "Which event characterizes the rising phase of a typical neuronal action potential?",
+      "options": [
+        "After-hyperpolarization",
+        "Resting membrane potential",
+        "Repolarization",
+        "Depolarization"
+      ],
+      "answer": "D",
+      "explanation": "During the rising phase, voltage-gated sodium channels open. Sodium enters the neuron and makes the membrane potential more positive.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 21,
+      "question": "Which ventricle normally has the thickest muscular wall?",
+      "options": [
+        "Right atrium",
+        "Right ventricle",
+        "Left atrium",
+        "Left ventricle"
+      ],
+      "answer": "D",
+      "explanation": "The left ventricle pumps blood through the systemic circulation at higher pressure than the right ventricle needs for the lungs. This requires a thicker muscular wall.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 22,
+      "question": "What is another name for the bicuspid heart valve?",
+      "options": [
+        "Pulmonary valve",
+        "Aortic valve",
+        "Mitral valve",
+        "Tricuspid valve"
+      ],
+      "answer": "C",
+      "explanation": "The mitral valve has two leaflets and lies between the left atrium and left ventricle. Bicuspid means two cusps or leaflets.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 23,
+      "question": "Which artery is palpated on the dorsum of the foot, just lateral to the extensor hallucis longus tendon?",
+      "options": [
+        "Femoral",
+        "Posterior tibial",
+        "Popliteal",
+        "Dorsalis pedis"
+      ],
+      "answer": "D",
+      "explanation": "The dorsalis pedis pulse is felt on top of the foot, usually just lateral to the extensor hallucis longus tendon.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 24,
+      "question": "Which area drains into the right lymphatic duct?",
+      "options": [
+        "Both lower limbs",
+        "Right upper limb",
+        "Left upper limb",
+        "Right lower limb"
+      ],
+      "answer": "B",
+      "explanation": "The right lymphatic duct drains the right upper limb and the right side of the head, neck and chest.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 25,
+      "question": "Which abdominal quadrant contains the sigmoid colon and lower descending colon?",
+      "options": [
+        "Left upper quadrant",
+        "Right lower quadrant",
+        "Left lower quadrant",
+        "Right upper quadrant"
+      ],
+      "answer": "C",
+      "explanation": "The lower descending colon continues into the sigmoid colon on the lower left side of the abdomen.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 26,
+      "question": "Which vitamin supports calcium absorption and bone mineralization?",
+      "options": [
+        "Vitamin C",
+        "Vitamin B12",
+        "Vitamin K",
+        "Vitamin D"
+      ],
+      "answer": "D",
+      "explanation": "Vitamin D helps the intestine absorb calcium and phosphate. These minerals are needed for bone mineralization.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 27,
+      "question": "Which vitamin is associated with normal blood clotting?",
+      "options": [
+        "Vitamin B6",
+        "Vitamin K",
+        "Vitamin D",
+        "Vitamin A"
+      ],
+      "answer": "B",
+      "explanation": "Vitamin K helps the liver make several clotting factors functional, including factors II, VII, IX and X.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 28,
+      "question": "Deficiency of which vitamin may cause night blindness?",
+      "options": [
+        "Vitamin C",
+        "Vitamin K",
+        "Vitamin D",
+        "Vitamin A"
+      ],
+      "answer": "D",
+      "explanation": "Vitamin A is needed by the light-sensitive cells that help you see in dim light. Deficiency can make night vision difficult.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 29,
+      "question": "Which nerve supplies the hypothenar muscles?",
+      "options": [
+        "Ulnar nerve",
+        "Axillary nerve",
+        "Musculocutaneous nerve",
+        "Radial nerve"
+      ],
+      "answer": "A",
+      "explanation": "The ulnar nerve supplies the hypothenar muscles at the base of the little finger, including abductor digiti minimi.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 30,
+      "question": "Which ligament is also known as the spring ligament?",
+      "options": [
+        "Plantar calcaneonavicular ligament",
+        "Calcaneofibular ligament",
+        "Anterior talofibular ligament",
+        "Posterior cruciate ligament"
+      ],
+      "answer": "A",
+      "explanation": "The plantar calcaneonavicular ligament supports the head of the talus and helps maintain the medial longitudinal arch.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 31,
+      "question": "Which nerve lesion is classically associated with wrist drop?",
+      "options": [
+        "Axillary nerve",
+        "Ulnar nerve",
+        "Median nerve",
+        "Radial nerve"
+      ],
+      "answer": "D",
+      "explanation": "The radial nerve powers wrist extension. A lesion affecting these motor fibres can leave the wrist hanging in flexion.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 32,
+      "question": "A client has weak finger abduction and a clawing pattern of the ulnar digits. Which nerve is most likely involved?",
+      "options": [
+        "Axillary nerve",
+        "Radial nerve",
+        "Ulnar nerve",
+        "Musculocutaneous nerve"
+      ],
+      "answer": "C",
+      "explanation": "The ulnar nerve supplies the interossei for finger abduction and the medial lumbricals for the ring and little fingers. Weakness can produce clawing of those digits.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 33,
+      "question": "Weak foot eversion with reduced sensation over much of the dorsum of the foot suggests involvement of which nerve?",
+      "options": [
+        "Tibial nerve",
+        "Obturator nerve",
+        "Femoral nerve",
+        "Superficial fibular (peroneal) nerve"
+      ],
+      "answer": "D",
+      "explanation": "The superficial fibular nerve supplies the main foot everters and sensation over most of the top of the foot. [1] References in supplied guide: StatPearls, Superficial Fibular Nerve.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 34,
+      "question": "Which nerve supplies flexor carpi ulnaris?",
+      "options": [
+        "Ulnar nerve",
+        "Radial nerve",
+        "Axillary nerve",
+        "Median nerve"
+      ],
+      "answer": "A",
+      "explanation": "The ulnar nerve supplies flexor carpi ulnaris, which flexes and ulnarly deviates the wrist.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 35,
+      "question": "Which nerve contributes to the innervation of levator scapulae?",
+      "options": [
+        "Suprascapular nerve",
+        "Dorsal scapular nerve",
+        "Thoracodorsal nerve",
+        "Long thoracic nerve"
+      ],
+      "answer": "B",
+      "explanation": "The dorsal scapular nerve contributes to levator scapulae innervation. Direct cervical branches, typically C3 and C4, also contribute.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 36,
+      "question": "Which movement is commonly used to assess the L2 myotome?",
+      "options": [
+        "Wrist flexion",
+        "Ankle plantarflexion",
+        "Hip flexion",
+        "Great toe extension"
+      ],
+      "answer": "C",
+      "explanation": "Resisted hip flexion is commonly used to screen the L2 myotome. Neighbouring lumbar levels also contribute to the movement.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 37,
+      "question": "Which reflex is commonly used to assess the S1 nerve root?",
+      "options": [
+        "Triceps reflex",
+        "Achilles tendon reflex",
+        "Brachioradialis reflex",
+        "Biceps reflex"
+      ],
+      "answer": "B",
+      "explanation": "A tap to the Achilles tendon normally produces plantarflexion through the tibial nerve. S1 is the main nerve root screened. [2] References in supplied guide: StatPearls, Deep Tendon Reflexes.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 38,
+      "question": "Which deep tendon reflex is associated primarily with L4?",
+      "options": [
+        "Biceps reflex",
+        "Patellar reflex",
+        "Triceps reflex",
+        "Achilles reflex"
+      ],
+      "answer": "B",
+      "explanation": "The patellar reflex activates the quadriceps through the femoral nerve. It spans L2–L4, with L4 the main level tested. [2] References in supplied guide: StatPearls, Deep Tendon Reflexes.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 39,
+      "question": "Which reflex change is characteristic of an established upper motor neuron lesion?",
+      "options": [
+        "Absent reflexes in all cases",
+        "Normal reflexes in all cases",
+        "Loss of all sensation only",
+        "Hyperreflexia"
+      ],
+      "answer": "D",
+      "explanation": "An established upper motor neuron lesion can reduce descending inhibition of spinal reflexes. Tendon reflexes may become exaggerated, which is called hyperreflexia. [2] References in supplied guide: StatPearls, Deep Tendon Reflexes.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 40,
+      "question": "Which condition involves narrowing of the spinal canal?",
+      "options": [
+        "Spinal stenosis",
+        "Plantar fasciitis",
+        "Spondylolisthesis",
+        "Dupuytren contracture"
+      ],
+      "answer": "A",
+      "explanation": "Spinal stenosis is narrowing of the spinal canal. This can crowd the spinal cord or nerve roots, depending on the level. [3] References in supplied guide: AAOS OrthoInfo, Lumbar Spinal Stenosis.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 41,
+      "question": "Which movement commonly aggravates symptoms of lumbar spinal stenosis?",
+      "options": [
+        "Lumbar extension",
+        "Ankle plantarflexion",
+        "Lumbar flexion",
+        "Wrist flexion"
+      ],
+      "answer": "A",
+      "explanation": "Lumbar extension tends to narrow the space available to the nerves and can worsen symptoms. Many people with lumbar stenosis feel relief when bending forward. [3] References in supplied guide: AAOS OrthoInfo, Lumbar Spinal Stenosis.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 42,
+      "question": "Which term describes anterior slippage of one vertebra relative to another?",
+      "options": [
+        "Adhesive capsulitis",
+        "Anterolisthesis (a form of spondylolisthesis)",
+        "Scoliosis",
+        "Spinal stenosis"
+      ],
+      "answer": "B",
+      "explanation": "Antero- means forward. Anterolisthesis is the forward slip of a vertebra relative to the vertebra below it.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 43,
+      "question": "Which condition is associated with a capsular restriction of the shoulder?",
+      "options": [
+        "Adhesive capsulitis",
+        "Plantar fasciitis",
+        "Lateral epicondylitis",
+        "Carpal tunnel syndrome"
+      ],
+      "answer": "A",
+      "explanation": "Adhesive capsulitis stiffens the shoulder capsule and limits both active and passive range of motion. External rotation is usually the most restricted. [4] References in supplied guide: AAPM&R KnowledgeNow, Adhesive Capsulitis.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 44,
+      "question": "Which condition commonly presents with heel pain during the first steps in the morning?",
+      "options": [
+        "Iliopectineal bursitis",
+        "Dupuytren contracture",
+        "Lateral epicondylitis",
+        "Plantar fasciitis"
+      ],
+      "answer": "D",
+      "explanation": "Plantar fasciitis commonly causes plantar heel pain when the fascia is first loaded after rest, especially with the first steps in the morning. [5] References in supplied guide: APTA Orthopedics, Heel Pain and Plantar Fasciitis Clinical Practice Guideline.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 45,
+      "question": "Which condition involves thickening and contracture of the palmar fascia?",
+      "options": [
+        "Thoracic outlet syndrome",
+        "Lateral epicondylitis",
+        "Dupuytren contracture",
+        "Adhesive capsulitis"
+      ],
+      "answer": "C",
+      "explanation": "Dupuytren contracture causes thickening and shortening of the palmar fascia. Cords can gradually pull the ring or little finger into flexion.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 46,
+      "question": "A client reports lateral elbow pain associated with loading the wrist extensors. Which condit[ion is] most consistent with this presentation?",
+      "options": [
+        "Carpal dislocation",
+        "Lateral epicondylitis",
+        "Iliopectineal bursitis",
+        "Plantar fasciitis"
+      ],
+      "answer": "B",
+      "explanation": "Loading the wrist extensors stresses their common tendon at the lateral epicondyle. Pain in that area is the clue to lateral epicondylitis.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 47,
+      "question": "Which condition may cause anterior hip or groin pain in a runner?",
+      "options": [
+        "Prepatellar bursitis",
+        "Iliopectineal bursitis",
+        "Olecranon bursitis",
+        "Lateral epicondylitis"
+      ],
+      "answer": "B",
+      "explanation": "The iliopectineal bursa lies deep at the front of the hip near the iliopsoas. Irritation there can cause anterior hip or groin pain.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 48,
+      "question": "What does a grade II ligament sprain generally involve?",
+      "options": [
+        "Complete bone fracture",
+        "Partial ligament tear",
+        "Complete ligament rupture",
+        "No ligament injury"
+      ],
+      "answer": "B",
+      "explanation": "A grade II sprain generally means some ligament fibres have torn. A complete tear is generally classified as grade III. [6] References in supplied guide: AAOS OrthoInfo, Sprained Ankle.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 49,
+      "question": "Which condition is associated with bronchospasm, wheezing and difficulty exhaling?",
+      "options": [
+        "Asthma",
+        "Melanoma",
+        "Mumps",
+        "Rickets"
+      ],
+      "answer": "A",
+      "explanation": "Asthma can narrow the airways through bronchospasm and inflammation. Air moving through the narrowed airways can cause wheezing, especially during exhalation. [7] References in supplied guide: Asthma Canada, Asthma and Exercise.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 50,
+      "question": "Which condition is classically associated with parotid gland swelling?",
+      "options": [
+        "Psoriasis",
+        "Spinal stenosis",
+        "Mumps",
+        "Asthma"
+      ],
+      "answer": "C",
+      "explanation": "Mumps classically causes painful swelling of one or both parotid salivary glands near the jaw and ears. [8] References in supplied guide: Public Health Agency of Canada, Mumps Symptoms and Treatment.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 51,
+      "question": "Which condition can result from vitamin D deficiency in children?",
+      "options": [
+        "Hepatitis A",
+        "Mumps",
+        "Rickets",
+        "Melanoma"
+      ],
+      "answer": "C",
+      "explanation": "Vitamin D deficiency can impair mineralization of growing bones and growth plates. This condition in children is called rickets.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 52,
+      "question": "Which condition should be suspected when a mole becomes asymmetric and progressiv[ely] enlarges?",
+      "options": [
+        "Bursitis",
+        "Plantar fasciitis",
+        "Simple contusion",
+        "Melanoma"
+      ],
+      "answer": "D",
+      "explanation": "Asymmetry and enlargement are warning signs in the ABCDE skin check. They raise suspicion for melanoma and warrant medical assessment. [9] References in supplied guide: Canadian Cancer Society, Signs and Symptoms of Melanoma.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 53,
+      "question": "Which route is typical for transmission of hepatitis A?",
+      "options": [
+        "Genetic inheritance",
+        "Direct nerve transmission",
+        "Airborne spread only",
+        "Fecal-oral route"
+      ],
+      "answer": "D",
+      "explanation": "Hepatitis A usually spreads when the virus from contaminated stool enters the mouth, such as through contaminated food, water or hands. [10] References in supplied guide: Public Health Agency of Canada, Causes of Hepatitis A.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 54,
+      "question": "[Source wording incomplete] Which condition may present with left lower quadrant pain and fever due to inflamed c[…] pouches?",
+      "options": [
+        "Rickets",
+        "Asthma",
+        "Diverticulitis",
+        "Thoracic outlet syndrome"
+      ],
+      "answer": "C",
+      "explanation": "Diverticulitis occurs when small pouches in the colon become inflamed. Left lower abdominal pain with fever is a common presentation. [11] References in supplied guide: NIDDK, Symptoms and Causes of Diverticular Disease.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 55,
+      "question": "What term describes an abnormally fast heart rate?",
+      "options": [
+        "Tachycardia",
+        "Hypotonia",
+        "Bradycardia",
+        "Hyperreflexia"
+      ],
+      "answer": "A",
+      "explanation": "Tachycardia means a faster-than-normal heart rate. In adults, a resting heart rate over 100 beats per minute is commonly called tachycardia. [12] References in supplied guide: American Heart Association, All About Heart Rate.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 56,
+      "question": "A stroke affecting one cerebral hemisphere may produce limb weakness on which side?",
+      "options": [
+        "Same side in every case",
+        "Neither side",
+        "Only the face on both sides",
+        "Opposite side of the body"
+      ],
+      "answer": "D",
+      "explanation": "Most motor fibres controlling the limbs cross in the lower brainstem. Injury to one cerebral hemisphere can therefore weaken limbs on the opposite side.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 57,
+      "question": "Which medication class is commonly prescribed for hypertension and can reduce heart rate?",
+      "options": [
+        "Topical emollients",
+        "Beta-blockers",
+        "Antihistamines",
+        "Antifungals"
+      ],
+      "answer": "B",
+      "explanation": "Beta-blockers reduce the heart’s response to adrenaline. They can lower heart rate and blood pressure. [13] References in supplied guide: American Heart Association, How Beta-Blockers Affect Exercise.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 58,
+      "question": "Which condition is associated with fluid overload and requires caution with lymphatic drainag[e?]",
+      "options": [
+        "Congestive heart failure",
+        "Uncomplicated muscle tightness",
+        "Healed ankle sprain",
+        "Stable plantar fasciitis"
+      ],
+      "answer": "A",
+      "explanation": "Congestive heart failure can cause fluid buildup and swelling. Decompensated heart failure is a reason to defer manual lymphatic drainage and seek medical guidance. [14] References in supplied guide: CMAJ, Contraindications to Lymphedema Treatment, Box 4.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 59,
+      "question": "Which term describes a lateral curvature of the spine?",
+      "options": [
+        "Bronchospasm",
+        "Hyperemia",
+        "Edema",
+        "Scoliosis"
+      ],
+      "answer": "D",
+      "explanation": "Scoliosis is a sideways curvature of the spine, commonly accompanied by vertebral rotation.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 60,
+      "question": "Which term describes increased blood flow in a tissue?",
+      "options": [
+        "Hyperemia",
+        "Atrophy",
+        "Anesthesia",
+        "Ischemia"
+      ],
+      "answer": "A",
+      "explanation": "Hyperemia means increased blood flow to a tissue. It can show up as temporary warmth or redness.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 61,
+      "question": "Which order represents the classic GH capsular pattern from greatest to least restriction?",
+      "options": [
+        "Flexion, adduction, extension",
+        "Abduction, flexion, external rotation",
+        "External rotation, abduction, internal rotation",
+        "Internal rotation, extension, abduction"
+      ],
+      "answer": "C",
+      "explanation": "In the classic glenohumeral capsular pattern, external rotation has the greatest loss, followed by abduction and then internal rotation.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 62,
+      "question": "What is the approximate loose-packed resting position of the tibiofemoral joint?",
+      "options": [
+        "Full extension",
+        "25 degrees of flexion",
+        "90 degrees of flexion",
+        "Maximum flexion"
+      ],
+      "answer": "B",
+      "explanation": "About 25 degrees of flexion is a commonly taught loose-packed position for the tibiofemoral joint. The capsule and ligaments are relatively slack. [15] References in supplied guide: F.A. Davis, Mobilization Notes, Knee.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 63,
+      "question": "Which end-feel is normally expected at the end of knee flexion?",
+      "options": [
+        "Hard bony contact",
+        "Empty",
+        "Soft tissue approximation",
+        "Springy block"
+      ],
+      "answer": "C",
+      "explanation": "With full knee flexion, the calf and back of the thigh press together. That soft-tissue contact produces the usual soft end-feel. [15] References in supplied guide: F.A. Davis, Mobilization Notes, Knee.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 64,
+      "question": "Which end-feel is normally expected at terminal elbow extension?",
+      "options": [
+        "Soft tissue approximation",
+        "Empty",
+        "Muscle spasm",
+        "Hard (bony)"
+      ],
+      "answer": "D",
+      "explanation": "At terminal elbow extension, the olecranon meets the olecranon fossa of the humerus. This bony contact gives a hard end-feel.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 65,
+      "question": "Which position is classically close-packed for the humeroulnar joint?",
+      "options": [
+        "45 degrees of flexion",
+        "Maximum flexion",
+        "90 degrees of flexion",
+        "Full extension"
+      ],
+      "answer": "D",
+      "explanation": "The humeroulnar joint is classically close-packed in full extension. The joint is most congruent and its supporting tissues are relatively taut.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 66,
+      "question": "Which accessory glide is commonly used to improve glenohumeral abduction?",
+      "options": [
+        "Medial glide of the patella",
+        "Inferior glide",
+        "Anterior glide of the clavicle",
+        "Superior glide"
+      ],
+      "answer": "B",
+      "explanation": "During abduction, the humeral head rolls upward and glides downward in the classic joint-motion model. An inferior glide addresses the downward accessory motion. [16] References in supplied guide: Kisner and Colby, Therapeutic Exercise, Joint Mobilization.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 67,
+      "question": "Which femoral head glide is commonly used to improve hip extension?",
+      "options": [
+        "Anterior glide",
+        "Inferior glide of the patella",
+        "Posterior glide",
+        "Superior glide of the scapula"
+      ],
+      "answer": "A",
+      "explanation": "In the conventional mobilization model, hip extension is paired with an anterior glide of the femoral head. [17] References in supplied guide: Kisner and Colby, Therapeutic Exercise, Hip Mobilization.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 68,
+      "question": "Which femoral head glide is commonly associated with improving hip flexion in the review notes?",
+      "options": [
+        "Anterior glide",
+        "Superior glide of the clavicle",
+        "Lateral glide of the ulna",
+        "Posterior glide"
+      ],
+      "answer": "D",
+      "explanation": "In the conventional mobilization model, hip flexion is paired with a posterior glide of the femoral head. [17] References in supplied guide: Kisner and Colby, Therapeutic Exercise, Hip Mobilization.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 69,
+      "question": "In joint mobilization terminology, distraction is directed in what relationship to the treatment plane[?]",
+      "options": [
+        "Perpendicular",
+        "Parallel",
+        "Tangential only",
+        "Circular only"
+      ],
+      "answer": "A",
+      "explanation": "Distraction separates joint surfaces by pulling perpendicular to the treatment plane. A glide travels along that plane. [16] References in supplied guide: Kisner and Colby, Therapeutic Exercise, Joint Mobilization.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 70,
+      "question": "Which description matches a grade I oscillatory joint mobilization?",
+      "options": [
+        "Large amplitude into end-range resistance",
+        "Small amplitude at the end of available range",
+        "Small amplitude near the beginning of available range",
+        "High-velocity thrust"
+      ],
+      "answer": "C",
+      "explanation": "Maitland grade I uses small oscillations near the start of the available range, where the joint is still away from resistance. [16] References in supplied guide: Kisner and Colby, Therapeutic Exercise, Joint Mobilization.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 71,
+      "question": "Which test involves flexion, abduction and external rotation of the hip?",
+      "options": [
+        "Windlass test",
+        "Neer test",
+        "FABER (Patrick) test",
+        "Posterior drawer test"
+      ],
+      "answer": "C",
+      "explanation": "FABER stands for Flexion, ABduction and External Rotation. This puts the hip into the familiar figure-four position. [18] References in supplied guide: American Family Physician, Evaluation of the Patient with Hip Pain.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 72,
+      "question": "A positive FABER test may help identify symptoms arising from which regions?",
+      "options": [
+        "Cervical spine only",
+        "Wrist or hand",
+        "Hip or sacroiliac joint",
+        "Elbow only"
+      ],
+      "answer": "C",
+      "explanation": "FABER can provoke symptoms from the hip or sacroiliac region. Groin pain can point toward the hip, while familiar posterior pelvic pain can point toward the SI region. [18] References in supplied guide: American Family Physician, Evaluation of the Patient with Hip Pain.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 73,
+      "question": "Which test assesses the acromioclavicular joint through horizontal adduction of the shoulder?",
+      "options": [
+        "Murphy sign",
+        "Cross-body adduction test",
+        "Windlass test",
+        "Posterior sag test"
+      ],
+      "answer": "B",
+      "explanation": "Bringing the arm across the chest puts stress on the AC joint. Pain felt specifically over that joint is the relevant finding. [19] References in supplied guide: American Family Physician, Clinical Evaluation of the Painful Shoulder.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 74,
+      "question": "Which test applies a shearing or compression force around the acromioclavicular joint?",
+      "options": [
+        "AC shear test",
+        "Piriformis length test",
+        "Yergason test",
+        "FABER test"
+      ],
+      "answer": "A",
+      "explanation": "The AC shear test stresses the acromioclavicular joint by applying compression or shear around the distal clavicle and acromion. Local AC joint pain is the clue.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 75,
+      "question": "Which test involves passive shoulder elevation with internal rotation to provoke subacromial symptoms?",
+      "options": [
+        "Posterior drawer test",
+        "Windlass test",
+        "Murphy sign",
+        "Neer impingement test"
+      ],
+      "answer": "D",
+      "explanation": "The Neer test moves the shoulder into passive elevation with the humerus internally rotated. Reproduction of familiar pain can suggest a subacromial source. [19] References in supplied guide: American Family Physician, Clinical Evaluation of the Painful Shoulder.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 76,
+      "question": "Which test uses passive extension of the great toe to load the plantar fascia?",
+      "options": [
+        "AC shear test",
+        "Neer test",
+        "FABER test",
+        "Windlass test"
+      ],
+      "answer": "D",
+      "explanation": "Passive great-toe extension winds the plantar fascia around the metatarsal head and increases tension. Reproduction of familiar plantar heel pain is the finding of interest. [5] References in supplied guide: APTA Orthopedics, Heel Pain and Plantar Fasciitis Clinical Practice Guideline.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 77,
+      "question": "Which knee test evaluates posterior translation of the tibia to assess the PCL?",
+      "options": [
+        "Posterior drawer test",
+        "Neer test",
+        "FABER test",
+        "Windlass test"
+      ],
+      "answer": "A",
+      "explanation": "The posterior drawer tests how far the tibia moves backward relative to the femur. The posterior cruciate ligament normally limits that motion. [20] References in supplied guide: AAPM&R KnowledgeNow, Posterior Cruciate Ligament Injuries.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 78,
+      "question": "Which observation can suggest a posterior cruciate ligament injury?",
+      "options": [
+        "Loss of elbow extension only",
+        "Clawing of the fingers",
+        "Posterior sag of the tibia",
+        "Wrist drop"
+      ],
+      "answer": "C",
+      "explanation": "With the knee bent, the tibia can sag backward when the posterior cruciate ligament fails to control posterior translation. [20] References in supplied guide: AAPM&R KnowledgeNow, Posterior Cruciate Ligament Injuries.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 79,
+      "question": "Which sign may be associated with lunate dislocation in the supplied notes?",
+      "options": [
+        "Murphy sign at the third metacarpal",
+        "Positive FABER test",
+        "Positive posterior sag sign",
+        "Positive Windlass test"
+      ],
+      "answer": "A",
+      "explanation": "The wrist Murphy sign describes loss of the usual prominence of the third knuckle when making a fist. It is a clue to possible lunate dislocation. [21] References in supplied guide: BMJ Case Reports, Isolated Lunate Dislocation.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 80,
+      "question": "Which test may be used to assess the long head of the biceps tendon through resisted forearm supination?",
+      "options": [
+        "FABER test",
+        "Posterior drawer test",
+        "Yergason test",
+        "Windlass test"
+      ],
+      "answer": "C",
+      "explanation": "Yergason’s test uses resisted forearm supination to load the biceps. Familiar pain around the bicipital groove is the finding of interest. [19] References in supplied guide: American Family Physician, Clinical Evaluation of the Painful Shoulder.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 81,
+      "question": "Which structure is commonly assessed by the Speed test?",
+      "options": [
+        "Spring ligament",
+        "Posterior cruciate ligament",
+        "Plantar fascia",
+        "Long head of biceps tendon"
+      ],
+      "answer": "D",
+      "explanation": "Speed’s test uses resisted shoulder flexion to load the long head of the biceps tendon. Familiar pain at the bicipital groove supports this as a structure to assess. [19] References in supplied guide: American Family Physician, Clinical Evaluation of the Painful Shoulder.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 82,
+      "question": "Which test is specifically intended to assess piriformis extensibility?",
+      "options": [
+        "AC shear test",
+        "Piriformis length test",
+        "Neer impingement test",
+        "Posterior sag test"
+      ],
+      "answer": "B",
+      "explanation": "The piriformis length test places the hip in a position that lengthens the muscle and lets the examiner assess flexibility and symptom response.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 83,
+      "question": "Which joint combines rotation and translation during jaw opening?",
+      "options": [
+        "Temporomandibular joint",
+        "Humeroulnar joint",
+        "Distal interphalangeal joint",
+        "Talocrural joint"
+      ],
+      "answer": "A",
+      "explanation": "The temporomandibular joint hinges early in opening. As the mouth opens farther, the condyle and disc also glide forward.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 84,
+      "question": "How is the talocrural joint generally classified?",
+      "options": [
+        "Fibrous suture",
+        "Modified synovial hinge joint",
+        "Cartilaginous symphysis",
+        "Ball-and-socket joint"
+      ],
+      "answer": "B",
+      "explanation": "The talocrural joint is a synovial hinge that primarily allows dorsiflexion and plantarflexion. Its slightly oblique axis accounts for the modified hinge designation.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 85,
+      "question": "Which plane is vertical, parallel to the midsagittal plane, but off-centre?",
+      "options": [
+        "Oblique plane only",
+        "Frontal plane",
+        "Parasagittal plane",
+        "Transverse plane"
+      ],
+      "answer": "C",
+      "explanation": "A parasagittal plane is vertical and runs parallel to the midline. It divides the body into unequal right and left portions.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 86,
+      "question": "Which structures can be observed or located during posterior pelvic assessment?",
+      "options": [
+        "Sternum and xiphoid process",
+        "Patellae and tibial tuberosities",
+        "Gluteal folds and posterior superior iliac spines",
+        "Anterior superior iliac spines only"
+      ],
+      "answer": "C",
+      "explanation": "The gluteal folds are visible from behind, and the posterior superior iliac spines are palpable landmarks on the back of the pelvis.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 87,
+      "question": "Which part of the gait cycle begins at toe-off and ends at the next initial contact?",
+      "options": [
+        "Midstance",
+        "Loading response",
+        "Stance phase",
+        "Swing phase"
+      ],
+      "answer": "D",
+      "explanation": "The swing phase starts when the foot leaves the floor at toe-off and ends at that foot’s next initial contact. [22] References in supplied guide: Sensors, Identification of Gait-Cycle Phases.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 88,
+      "question": "Approximately what portion of a normal walking gait cycle is the swing phase?",
+      "options": [
+        "90 percent",
+        "60 percent",
+        "10 percent",
+        "40 percent"
+      ],
+      "answer": "D",
+      "explanation": "At a typical walking speed, one limb spends about 40 percent of the gait cycle in swing and 60 percent in stance. [22] References in supplied guide: Sensors, Identification of Gait-Cycle Phases.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 89,
+      "question": "Which exercise is an example of an open kinetic chain movement?",
+      "options": [
+        "Seated knee extension with the foot free",
+        "Standing heel raise with feet on the floor",
+        "Wall squat with feet fixed",
+        "Standing squat with both feet planted"
+      ],
+      "answer": "A",
+      "explanation": "The foot is free to move during seated knee extension. That free distal end makes it an open kinetic chain exercise.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 90,
+      "question": "Which exercise most directly targets proprioception in a stable recovering ankle?",
+      "options": [
+        "Controlled balance exercise",
+        "Resting entirely without movement",
+        "Passive heat application",
+        "Repeated passive wrist flexion"
+      ],
+      "answer": "A",
+      "explanation": "Controlled balance work challenges the recovering ankle to sense its position and make small corrections. This trains proprioception and neuromuscular control. [23] References in supplied guide: APTA Orthopedics, Lateral Ankle Ligament Sprains Clinical Practice Guideline.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 91,
+      "question": "Which technique is associated in the notes with reducing muscle spasm by shortening the muscle?",
+      "options": [
+        "High-velocity thrust",
+        "Deep transverse friction in acute injury",
+        "Forceful lengthening",
+        "Muscle approximation"
+      ],
+      "answer": "D",
+      "explanation": "Muscle approximation moves the muscle attachments closer together. In the review notes, this shortened position is used with the aim of easing spasm or guarding.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 92,
+      "question": "Which gentle rhythmic technique is identified in the notes for managing spasticity?",
+      "options": [
+        "Aggressive deep friction",
+        "Rapid end-range stretching",
+        "Slow rocking",
+        "Fast percussion"
+      ],
+      "answer": "C",
+      "explanation": "Slow rocking uses gentle, repeated motion. The goal in this question is comfort and relaxation in a person with spasticity.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 93,
+      "question": "Which gentle massage technique is identified in the notes for an atrophied muscle?",
+      "options": [
+        "High-velocity mobilization",
+        "Slow effleurage",
+        "Aggressive stripping",
+        "Forceful tapotement"
+      ],
+      "answer": "B",
+      "explanation": "Slow effleurage is a gentle gliding stroke. It fits the question’s goal of using light contact over an atrophied muscle.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 94,
+      "question": "Which technique is associated with slow sustained fascial stretching?",
+      "options": [
+        "Myofascial release",
+        "Joint thrust",
+        "Tapotement",
+        "Rapid shaking only"
+      ],
+      "answer": "A",
+      "explanation": "Myofascial release uses slow, sustained loading or stretching of fascia and surrounding soft tissues.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 95,
+      "question": "Which named stroke is included in the notes as a myofascial technique?",
+      "options": [
+        "J-stroke",
+        "Windlass",
+        "FABER",
+        "Posterior drawer"
+      ],
+      "answer": "A",
+      "explanation": "The J-stroke is the named fascial technique in the notes. The hand follows a curved path while taking up tissue tension.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 96,
+      "question": "Which technique uses longitudinal pressure along a muscle's length?",
+      "options": [
+        "Posterior sag",
+        "Joint distraction",
+        "AC shear",
+        "Muscle stripping"
+      ],
+      "answer": "D",
+      "explanation": "Muscle stripping follows the length of a muscle with longitudinal pressure.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 97,
+      "question": "Which local tissue response may follow friction techniques?",
+      "options": [
+        "Loss of all sensation",
+        "Permanent loss of blood flow",
+        "Bone dislocation",
+        "Hyperemia"
+      ],
+      "answer": "D",
+      "explanation": "Friction may cause a temporary increase in local blood flow. This response is called hyperemia and may produce redness or warmth.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 98,
+      "question": "Which direction follows the usual course of the colon for gentle abdominal massage for uncomplicated constipation?",
+      "options": [
+        "Straight across the sternum",
+        "Counterclockwise only",
+        "From the feet to the knees",
+        "Clockwise"
+      ],
+      "answer": "D",
+      "explanation": "The colon’s course goes up the person’s right side, across the upper abdomen and down the left side. Viewed facing the abdomen, this is clockwise. [24] References in supplied guide: University Hospitals of Leicester NHS, Abdominal Massage for Constipation.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 99,
+      "question": "Which exercise is identified in the notes to support rehabilitation of plantar fasciitis?",
+      "options": [
+        "Intrinsic foot muscle strengthening",
+        "Repeated wrist ulnar deviation",
+        "Maximal resisted elbow extension",
+        "High-load jaw opening"
+      ],
+      "answer": "A",
+      "explanation": "Strengthening the small muscles within the foot helps support and control the arch. This can be part of a plantar fasciitis rehabilitation program. [5] References in supplied guide: APTA Orthopedics, Heel Pain and Plantar Fasciitis Clinical Practice Guideline.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 100,
+      "question": "Which movement combination is described in the review notes for stretching tensor fasciae lata[e?]",
+      "options": [
+        "Hip adduction, extension and lateral rotation",
+        "Knee extension and ankle dorsiflexion only",
+        "Hip abduction and flexion only",
+        "Hip abduction, flexion and medial rotation"
+      ],
+      "answer": "A",
+      "explanation": "Tensor fasciae latae helps flex, abduct and medially rotate the hip. Extension, adduction and lateral rotation lengthen it.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 101,
+      "question": "[Source wording incomplete] Which exercise may be suitable for an uncomplicated pregnancy with increased lumbar lordos[is][…] comfortable and cleared as needed?",
+      "options": [
+        "High-impact jumping",
+        "Supported pelvic tilt against a wall",
+        "Maximal loaded lumbar extension",
+        "Prolonged breath-holding under heavy load"
+      ],
+      "answer": "B",
+      "explanation": "A supported pelvic tilt teaches gentle pelvic control. Tilting the pelvis back can temporarily reduce the low-back arch while the wall provides support. [25] References in supplied guide: NHS 111 Wales, Exercise in Pregnancy.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 102,
+      "question": "Which activity is an example of low-impact pregnancy exercise in the notes?",
+      "options": [
+        "Walking",
+        "Contact sport",
+        "Repeated high-impact jumping",
+        "Maximal sprinting"
+      ],
+      "answer": "A",
+      "explanation": "Walking is a low-impact aerobic activity. It is commonly suggested for people with uncomplicated pregnancies who can exercise comfortably. [25] References in supplied guide: NHS 111 Wales, Exercise in Pregnancy.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 103,
+      "question": "Which technique should be avoided over an irritable sciatic nerve region during piriformis treatment?",
+      "options": [
+        "Light effleurage away from symptoms",
+        "Comfortable supported positioning",
+        "Heavy focal pressure with the olecranon",
+        "Gentle broad contact"
+      ],
+      "answer": "C",
+      "explanation": "The olecranon concentrates pressure over a small area. Heavy pressure near an irritable sciatic nerve can provoke tingling or radiating pain.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 104,
+      "question": "Which muscle stretch is commonly considered in a treatment plan for a client with pectoralis minor tightness contributing to thoracic outlet symptoms?",
+      "options": [
+        "Intrinsic foot stretch",
+        "Brachialis stretch",
+        "Soleus stretch",
+        "Pectoralis minor stretch"
+      ],
+      "answer": "D",
+      "explanation": "Pectoralis minor is the tight structure named in the question. Improving its flexibility can address one possible contributor to symptoms beneath the muscle.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 105,
+      "question": "What is a common treatment objective in the chronic stiffness stage of adhesive capsulitis, when tolerated?",
+      "options": [
+        "Improve tissue extensibility and comfortable mobility",
+        "Maintain complete immobilization indefinitely",
+        "Force movement through severe pain",
+        "Produce acute inflammation"
+      ],
+      "answer": "A",
+      "explanation": "In the stiffness stage, the goal is to improve tolerable motion and tissue flexibility. The intensity is guided by the person’s symptoms and irritability. [4] References in supplied guide: AAPM&R KnowledgeNow, Adhesive Capsulitis.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 106,
+      "question": "Which hydrotherapy modality is generally considered for a recent sprain with acute swelling, if sensation and circulation are intact?",
+      "options": [
+        "Cold application with appropriate protection",
+        "Intense prolonged heat",
+        "Unmonitored heat overnight",
+        "Scalding immersion"
+      ],
+      "answer": "A",
+      "explanation": "Protected cold may help with short-term pain in a recent sprain when sensation and circulation are intact. A barrier protects the skin during application. [23][26] References in supplied guide: APTA Orthopedics, Lateral Ankle Ligament Sprains Clinical Practice Guideline; Physiotherapy Canada, Thermal Agents and Impaired Sensation.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 107,
+      "question": "Which hydrotherapy approach alternates warm and cool applications?",
+      "options": [
+        "Cryotherapy alone",
+        "Contrast hydrotherapy",
+        "Neutral immersion only",
+        "Dry heat alone"
+      ],
+      "answer": "B",
+      "explanation": "Contrast hydrotherapy alternates warm and cool applications.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 108,
+      "question": "Which modality may be considered in a chronic non-inflamed bursitis presentation when heat is tolerated?",
+      "options": [
+        "Gentle heat",
+        "Intense friction directly on the bursa",
+        "Unmonitored extreme cold",
+        "Forceful compression"
+      ],
+      "answer": "A",
+      "explanation": "For the chronic, non-inflamed presentation in the stem, gentle heat may ease surrounding stiffness when it is comfortable and tolerated. [27] References in supplied guide: Arthritis Foundation, Bursitis.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 109,
+      "question": "Which type of hydrotherapy should be avoided when a client has loss of protective sensation in the treatment area?",
+      "options": [
+        "Temperature monitoring",
+        "Extreme hot or cold application",
+        "Careful neutral-temperature measures when appropriate",
+        "Skin inspection"
+      ],
+      "answer": "B",
+      "explanation": "Reduced protective sensation limits the person’s ability to recognize harmful temperatures. Extreme heat or cold can injure the skin before the person feels it. [26] References in supplied guide: Physiotherapy Canada, Thermal Agents and Impaired Sensation.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 110,
+      "question": "Which technique should generally be avoided directly over a newly injured, swollen ankle?",
+      "options": [
+        "Deep friction",
+        "Observation of swelling",
+        "Gentle non-provocative contact away from injury",
+        "Comfortable positioning"
+      ],
+      "answer": "A",
+      "explanation": "Deep friction applies concentrated mechanical stress. Direct pressure can aggravate pain and irritation over a newly injured and swollen ankle. [23] References in supplied guide: APTA Orthopedics, Lateral Ankle Ligament Sprains Clinical Practice Guideline.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 111,
+      "question": "Which approach is listed for use over a sheet or drape?",
+      "options": [
+        "Skin inspection through opaque linen",
+        "Needle insertion",
+        "Gentle stroking",
+        "Direct skin friction with lotion"
+      ],
+      "answer": "C",
+      "explanation": "Gentle stroking can be performed through a sheet while preserving coverage. The therapist discusses draping preferences and obtains consent for the contact. [28] References in supplied guide: CMTO, Professional Boundaries, Draping, and Physical Privacy.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 112,
+      "question": "Which exercise variation reduces the contribution of gastrocnemius during a calf stretch?",
+      "options": [
+        "Rotate the neck",
+        "Bend the knee",
+        "Flex the elbow",
+        "Lock the knee in extension"
+      ],
+      "answer": "B",
+      "explanation": "Bending the knee shortens gastrocnemius at the knee. This reduces its contribution to the stretch and places more emphasis on soleus.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 113,
+      "question": "Which muscle group is emphasized in the notes for scoliosis-related lumbar stretching?",
+      "options": [
+        "Quadratus lumborum",
+        "Wrist extensors",
+        "Lateral pterygoid",
+        "Hypothenar muscles"
+      ],
+      "answer": "A",
+      "explanation": "Quadratus lumborum is a deep lumbar muscle that helps with side-bending and pelvic control. Stretch selection in scoliosis depends on the individual curve and findings.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 114,
+      "question": "Which therapeutic exercise approach is associated in the notes with selected disc-related presentations?",
+      "options": [
+        "AC shear test",
+        "McKenzie approach",
+        "Windlass test",
+        "Posterior sag sign"
+      ],
+      "answer": "B",
+      "explanation": "The McKenzie approach uses repeated movements or positions chosen according to the symptom response. Centralization means symptoms move from the limb toward the spine. [29] References in supplied guide: StatPearls, McKenzie Back Exercises.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 115,
+      "question": "Which type of massage is specifically identified in the review notes as a concern for a client with congestive heart failure?",
+      "options": [
+        "Verbal relaxation coaching",
+        "Gentle contact without fluid mobilization",
+        "Manual lymphatic drainage",
+        "Supported positioning"
+      ],
+      "answer": "C",
+      "explanation": "Manual lymphatic drainage mobilizes fluid. In decompensated heart failure, fluid-mobilizing treatment should be deferred pending medical guidance. [14] References in supplied guide: CMAJ, Contraindications to Lymphedema Treatment, Box 4.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 116,
+      "question": "Which exercise is most appropriate to strengthen the intrinsic foot muscles in a plantar fascia rehabilitation program?",
+      "options": [
+        "Resisted wrist flexion",
+        "Repeated jaw clenching",
+        "Heavy shoulder shrug",
+        "Controlled short-foot exercise"
+      ],
+      "answer": "D",
+      "explanation": "In a short-foot exercise, the person gently domes the arch while keeping the toes relaxed. This recruits the small muscles within the foot. [5] References in supplied guide: APTA Orthopedics, Heel Pain and Plantar Fasciitis Clinical Practice Guideline.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 117,
+      "question": "Which approach best describes a safe stretch for a muscle that is chronically shortened?",
+      "options": [
+        "Movement through severe pain",
+        "Sudden forceful ballistic movement",
+        "Gradual lengthening within tolerance",
+        "Sustained pressure over a painful nerve"
+      ],
+      "answer": "C",
+      "explanation": "Gradual, controlled lengthening within tolerance helps limit irritation and gives the person time to report their response.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 118,
+      "question": "When a client reports new tingling during deep piriformis work, what should the therapist do first?",
+      "options": [
+        "Increase pressure to reproduce symptoms",
+        "Continue until sensation disappears",
+        "Apply extreme heat immediately",
+        "Stop the provoking pressure and reassess"
+      ],
+      "answer": "D",
+      "explanation": "New tingling can signal irritation of the sciatic nerve or nearby neural tissue. Remove the pressure first, then reassess the symptoms.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 119,
+      "question": "Which treatment modification is appropriate for a pregnant client uncomfortable lying supine?",
+      "options": [
+        "Insist on prolonged flat supine positioning",
+        "Increase abdominal pressure",
+        "Continue despite dizziness",
+        "Use comfortable supported side-lying positioning"
+      ],
+      "answer": "D",
+      "explanation": "Supported side-lying can relieve discomfort in supine. In later pregnancy it can also reduce pressure from the uterus on major blood vessels. [25] References in supplied guide: NHS 111 Wales, Exercise in Pregnancy.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 120,
+      "question": "What is the most appropriate goal for gentle rocking in a client with spasticity?",
+      "options": [
+        "Force maximal joint range",
+        "Produce a ligament tear",
+        "Promote relaxation and reduce excessive muscle tone when tolerated",
+        "Increase involuntary contraction"
+      ],
+      "answer": "C",
+      "explanation": "Gentle rocking is intended to promote comfort and relaxation. Any reduction in excessive muscle tone is a treatment goal and depends on the individual’s response.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 121,
+      "question": "What is the primary public-interest purpose of the CMTO Inquiries, Complaints and Reports Committee (ICRC)?",
+      "options": [
+        "Market massage therapy clinics",
+        "Address complaints and reports to support public protection",
+        "Provide massage treatments",
+        "Set private clinic prices"
+      ],
+      "answer": "B",
+      "explanation": "The ICRC reviews complaints and reports concerning an RMT’s conduct, competence or capacity. Its decisions are made with the protection of the public in mind. [30] References in supplied guide: CMTO, File a Complaint.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 122,
+      "question": "When a patient requests access to records after a clinic closes, who is responsible for ensuring appropriate access arrangements?",
+      "options": [
+        "The responsible health information custodian",
+        "The landlord automatically",
+        "The equipment supplier",
+        "Any unrelated therapist"
+      ],
+      "answer": "A",
+      "explanation": "The health information custodian responsible for the records must ensure an authorized way for patients to access them. CMTO requires patients to be told what will happen to records and how they can obtain copies when a practice closes. [31][32] References in supplied guide: CMTO, Standard of Practice for Record Keeping; CMTO, Health Information Custodians, Agents, and Privacy.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 123,
+      "question": "How long must an adult patient’s health records generally be retained after the last visit under Ontario massage therapy recordkeeping requirements?",
+      "options": [
+        "1 year",
+        "3 years",
+        "10 years",
+        "5 years"
+      ],
+      "answer": "C",
+      "explanation": "Ontario massage therapy standards require adult health records to be retained for at least 10 years after the last visit. For a patient under 18 at their last visit, the usual period is 10 years from their 18th birthday. [31] References in supplied guide: CMTO, Standard of Practice for Record Keeping.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 124,
+      "question": "A patient requests a change in the agreed treatment plan midway through a session. What should the RMT do before making the change?",
+      "options": [
+        "Ask another patient for approval",
+        "Proceed because consent was obtained initially",
+        "Discuss the proposed change and obtain informed consent",
+        "Wait until the next visit to mention the change"
+      ],
+      "answer": "C",
+      "explanation": "Consent applies to the agreed treatment. Discuss the proposed change and provide the information needed for the patient to decide before obtaining consent to proceed. [33] References in supplied guide: CMTO, Standard of Practice for Consent.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 125,
+      "question": "A patient withdraws consent during treatment. What is the most appropriate immediate response?",
+      "options": [
+        "Treat a different area without discussion",
+        "Stop the relevant treatment and respect the decision",
+        "Continue until the scheduled time ends",
+        "Ask the patient to endure the technique"
+      ],
+      "answer": "B",
+      "explanation": "A patient can withdraw consent at any point. Stop the treatment covered by the withdrawal immediately and respect the patient’s decision. [33] References in supplied guide: CMTO, Standard of Practice for Consent.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 126,
+      "question": "What is countertransference in a therapeutic relationship?",
+      "options": [
+        "The patient projects feelings about others onto the therapist",
+        "The therapist records the treatment duration",
+        "The therapist projects personal feelings onto the patient",
+        "The patient requests a receipt"
+      ],
+      "answer": "C",
+      "explanation": "Countertransference is when the therapist’s own feelings or past experiences influence their reactions to the patient or the care they provide.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 127,
+      "question": "What is transference in a therapeutic relationship?",
+      "options": [
+        "The patient requests a referral",
+        "The patient redirects feelings associated with another person toward the therapist",
+        "The therapist performs a joint glide",
+        "The therapist projects personal feelings onto the patient"
+      ],
+      "answer": "B",
+      "explanation": "Transference occurs when the patient directs feelings or expectations from another relationship toward the therapist.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 128,
+      "question": "Which situation represents a potential dual relationship?",
+      "options": [
+        "A patient schedules a follow-up",
+        "An RMT also enters a business partnership with a current patient",
+        "An RMT records an assessment finding",
+        "An RMT explains the treatment plan"
+      ],
+      "answer": "B",
+      "explanation": "A business partnership adds a financial relationship to the therapeutic one. The overlapping roles can create a conflict of interest and make professional boundaries harder to maintain. [28] References in supplied guide: CMTO, Professional Boundaries, Draping, and Physical Privacy.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 129,
+      "question": "A patient appears uncomfortable with draping during a treatment. What is the best response?",
+      "options": [
+        "Require the patient to accept the original drape",
+        "Pause, clarify preferences and adjust draping with consent",
+        "Remove additional draping without asking",
+        "Ignore the concern"
+      ],
+      "answer": "B",
+      "explanation": "Pause and ask what coverage would feel comfortable. Agree on the draping and obtain the patient’s consent before resuming. [28] References in supplied guide: CMTO, Professional Boundaries, Draping, and Physical Privacy.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 130,
+      "question": "Which type of interview question is useful to clarify a specific factual detail efficiently?",
+      "options": [
+        "A leading question designed to force agreement",
+        "Closed-ended question",
+        "An unrelated rhetorical question",
+        "A question about another patient's record"
+      ],
+      "answer": "B",
+      "explanation": "A closed-ended question asks for a brief, specific answer. For example, “Did the pain begin today?” helps establish a fact efficiently.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 131,
+      "question": "A researcher gathers numerical outcome measures and also interviews participants about th[eir] experiences. What research approach is this?",
+      "options": [
+        "Qualitative research only",
+        "Mixed-methods research",
+        "Anatomical classification",
+        "Quantitative research only"
+      ],
+      "answer": "B",
+      "explanation": "Mixed-methods research combines numerical measures with qualitative information, such as participants’ experiences described in interviews. [34] References in supplied guide: NIH, Best Practices for Mixed Methods Research.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 132,
+      "question": "[Source wording incomplete] Which data source represents qualitative information in a mixed-methods massage therap[y][…]",
+      "options": [
+        "Measured joint angles only",
+        "Numerical pain scores only",
+        "Number of appointments only",
+        "Interview descriptions of patient experiences"
+      ],
+      "answer": "D",
+      "explanation": "Interview descriptions tell you about someone’s experience in words. Descriptive information of this kind is qualitative. [34] References in supplied guide: NIH, Best Practices for Mixed Methods Research.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 133,
+      "question": "Which data source represents quantitative information?",
+      "options": [
+        "Narrative interview transcripts",
+        "Measured range of motion in degrees",
+        "Open-ended descriptions of comfort",
+        "Personal reflections without numerical measures"
+      ],
+      "answer": "B",
+      "explanation": "Range of motion expressed in degrees is a numerical measurement, so it is quantitative data. [34] References in supplied guide: NIH, Best Practices for Mixed Methods Research.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 134,
+      "question": "A patient asks an RMT to perform an intervention beyond the therapist's competence and scope. What is the best response?",
+      "options": [
+        "Explain the limitation and refer to an appropriate provider as needed",
+        "Attempt the intervention without training",
+        "Ask the patient to accept all risks and proceed",
+        "Guarantee the intervention will work"
+      ],
+      "answer": "A",
+      "explanation": "An RMT must work within the profession’s scope and their own competence. Explain the limitation and help the patient access an appropriate provider when needed. [35] References in supplied guide: CMTO, Standards of Practice on Assessment, Treatment and Professional Collaboration.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 135,
+      "question": "Which action is appropriate when treating a patient who has an active skin ulcer in the proposed treatment area?",
+      "options": [
+        "Apply deep friction across the ulcer",
+        "Cover it and proceed with aggressive pressure",
+        "Avoid direct massage over the ulcer and refer as indicated",
+        "Use strong pressure to remove damaged tissue"
+      ],
+      "answer": "C",
+      "explanation": "An active ulcer is an open area of skin. Direct massage can damage tissue or disrupt healing, so avoid the area and refer for appropriate care when indicated.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 136,
+      "question": "A patient has irritated psoriatic plaques on the forearm. What is the most appropriate modification?",
+      "options": [
+        "Use unmonitored extreme heat on the plaques",
+        "Apply vigorous friction to remove scales",
+        "Avoid direct irritating work over affected skin and assess other areas individually",
+        "Assume every area of the body is automatically contraindicated"
+      ],
+      "answer": "C",
+      "explanation": "Pressure and friction can irritate plaques and aggravate affected skin. Protect the irritated area and assess other areas individually before treating. [36] References in supplied guide: American Academy of Dermatology, Triggers for Psoriasis Flares.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 137,
+      "question": "A patient shows a suspicious enlarging asymmetric mole on the treatment area. What is the most appropriate response?",
+      "options": [
+        "Attempt to remove it with friction",
+        "Apply prolonged heat to the mole",
+        "Avoid working directly over it and recommend medical assessment",
+        "Diagnose melanoma definitively"
+      ],
+      "answer": "C",
+      "explanation": "An enlarging asymmetric mole has features that warrant medical assessment. Avoid direct work over it and recommend evaluation. [9] References in supplied guide: Canadian Cancer Society, Signs and Symptoms of Melanoma.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 138,
+      "question": "A patient presents with new severe dizziness and sudden speech difficulty. What is the best immediate response?",
+      "options": [
+        "Stop treatment and activate emergency medical services",
+        "Perform vigorous cervical stretching",
+        "Continue the appointment and reassess next week",
+        "Treat a levator scapulae trigger point first"
+      ],
+      "answer": "A",
+      "explanation": "Sudden difficulty speaking, especially with new severe dizziness, can signal stroke. Stop the session and call 911 immediately. [37] References in supplied guide: Heart & Stroke, Signs of Stroke.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 139,
+      "question": "A patient reports left lower quadrant abdominal pain with fever and suspected diverticulitis. What should the RMT do?",
+      "options": [
+        "Use deep clockwise abdominal massage",
+        "Defer abdominal treatment and recommend prompt medical evaluation",
+        "Recommend intense abdominal exercise immediately",
+        "Apply vigorous friction over the painful area"
+      ],
+      "answer": "B",
+      "explanation": "Left lower abdominal pain with fever can signal acute diverticulitis. Defer local treatment and recommend prompt medical evaluation. [11] References in supplied guide: NIDDK, Symptoms and Causes of Diverticular Disease.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 140,
+      "question": "A patient with hypertension takes a beta-blocker. Which consideration is most relevant before exercise or treatment?",
+      "options": [
+        "All massage therapy is automatically prohibited",
+        "Heart rate response may be reduced",
+        "The patient cannot experience fatigue",
+        "The medication always raises heart rate"
+      ],
+      "answer": "B",
+      "explanation": "Beta-blockers can lower resting pulse and blunt the normal rise in heart rate during exertion. The pulse may therefore be lower than expected for the effort. [13] References in supplied guide: American Heart Association, How Beta-Blockers Affect Exercise.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 141,
+      "question": "A patient with decompensated congestive heart failure asks for manual lymphatic drainage to reduce swelling. What should the therapist do?",
+      "options": [
+        "Assume swelling is unrelated to heart function",
+        "Defer fluid-mobilizing treatment and seek medical guidance",
+        "Use strong compression without assessment",
+        "Perform intensive lymphatic drainage immediately"
+      ],
+      "answer": "B",
+      "explanation": "Decompensated heart failure involves worsening cardiac function and may cause fluid overload. Defer manual lymphatic drainage and seek medical guidance. [14] References in supplied guide: CMAJ, Contraindications to Lymphedema Treatment, Box 4.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 142,
+      "question": "A patient with reduced sensation in the lower leg requests a very hot compress. What should the RMT do?",
+      "options": [
+        "Avoid unsafe heat exposure because protective sensation is impaired",
+        "Use hotter water to improve sensation",
+        "Leave the patient unattended with the compress",
+        "Apply the compress until the skin becomes painful"
+      ],
+      "answer": "A",
+      "explanation": "A person with reduced protective sensation may miss warning signs of a burn. Avoid unsafe heat exposure to the affected area. [26] References in supplied guide: Physiotherapy Canada, Thermal Agents and Impaired Sensation.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 143,
+      "question": "A patient with an acute grade II ankle sprain has swelling and tenderness. Which initial approach is most appropriate?",
+      "options": [
+        "Forceful end-range joint mobilization",
+        "Protect the injury and avoid forceful direct techniques",
+        "Deep friction over the injured ligament",
+        "Maximal resisted exercise through pain"
+      ],
+      "answer": "B",
+      "explanation": "Initial care protects the injured ligament and limits aggravating stress. Progress toward tolerable movement and loading as the injury allows. [23] References in supplied guide: APTA Orthopedics, Lateral Ankle Ligament Sprains Clinical Practice Guideline.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 144,
+      "question": "A patient has a positive Windlass test and morning heel pain. Which structure is the primary focus of assessment?",
+      "options": [
+        "Long head of biceps tendon",
+        "Acromioclavicular joint capsule",
+        "Plantar fascia",
+        "Ulnar collateral ligament of the elbow"
+      ],
+      "answer": "C",
+      "explanation": "Great-toe extension during the Windlass test puts tension on the plantar fascia. Familiar heel pain with the test and during the first steps of the day points to this structure. [5] References in supplied guide: APTA Orthopedics, Heel Pain and Plantar Fasciitis Clinical Practice Guideline.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 145,
+      "question": "A patient has shoulder stiffness with external rotation most restricted, then abduction. Which condition best fits the pattern?",
+      "options": [
+        "Posterior cruciate ligament sprain",
+        "Isolated plantar fasciitis",
+        "Adhesive capsulitis",
+        "Lateral epicondylitis"
+      ],
+      "answer": "C",
+      "explanation": "Adhesive capsulitis commonly limits active and passive shoulder movement, with external rotation especially restricted. Abduction is also restricted in the classic pattern. [4] References in supplied guide: AAPM&R KnowledgeNow, Adhesive Capsulitis.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 146,
+      "question": "A patient with suspected radial nerve dysfunction cannot actively extend the wrist effectively. Which additional action is appropriate?",
+      "options": [
+        "Assess neurological findings and refer if indicated",
+        "Apply heavy pressure to reproduce nerve symptoms",
+        "Ignore the motor deficit",
+        "Treat it as a confirmed fracture without assessment"
+      ],
+      "answer": "A",
+      "explanation": "Loss of active wrist extension is a motor deficit that deserves assessment. Check relevant strength and sensation within scope and refer when indicated. [38] References in supplied guide: StatPearls, Wrist Drop.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 147,
+      "question": "A patient has reduced balance and hearing. Which cranial nerve should be considered during assessment and referral?",
+      "options": [
+        "Olfactory nerve",
+        "Hypoglossal nerve",
+        "Vestibulocochlear nerve",
+        "Accessory nerve"
+      ],
+      "answer": "C",
+      "explanation": "Cranial nerve VIII carries information for both functions. Its vestibular branch serves balance and its cochlear branch serves hearing.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 148,
+      "question": "A patient experiences exertional wheezing and chest tightness and has a history of asthma. What should the therapist prioritize if symptoms occur during exercise?",
+      "options": [
+        "Continue until the symptoms become severe",
+        "Stop the activity and assess the need for appropriate assistance",
+        "Increase exercise intensity",
+        "Ask the patient to hold their breath"
+      ],
+      "answer": "B",
+      "explanation": "Wheezing and chest tightness during exercise can signal an asthma flare. Stop activity and assess breathing and the need for help. Severe breathing difficulty requires emergency assistance. [7] References in supplied guide: Asthma Canada, Asthma and Exercise.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 149,
+      "question": "A patient asks the therapist to release their health record to an unrelated third party. What is the appropriate first consideration?",
+      "options": [
+        "Destroy the original record",
+        "Release it automatically because the third party asked",
+        "Obtain and document the patient's express consent unless another lawful authority applies",
+        "Post the record publicly"
+      ],
+      "answer": "C",
+      "explanation": "Under Ontario’s PHIPA, disclosure to an unrelated third party generally requires express consent when relying on consent. Confirm and document what the patient authorizes and who may receive it, unless another lawful authority applies. [39][40] References in supplied guide: Ontario, Personal Health Information Protection Act, Section 18; CMTO, Standard of Practice for Privacy and Confidentiality.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    },
+    {
+      "id": 150,
+      "question": "A therapist notices personal emotional reactions influencing care decisions for a patient. What is the best professional response?",
+      "options": [
+        "Recognize possible countertransference and maintain appropriate boundaries",
+        "Ask the patient to manage the therapist's emotions",
+        "Act on the feelings without reflection",
+        "Ignore the influence on care"
+      ],
+      "answer": "A",
+      "explanation": "Recognizing countertransference helps keep clinical decisions centred on the patient. Maintain professional boundaries and seek appropriate support if your reactions affect care. [28] References in supplied guide: CMTO, Professional Boundaries, Draping, and Physical Privacy.",
+      "images": [],
+      "source": "RMT_Practice_Exam_Answers_and_Explanations.docx"
+    }
+  ]
+}
