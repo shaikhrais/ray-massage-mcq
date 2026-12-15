@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "scripts": {
+    "test": "node tests/rmt-paper.cjs"
+  },
+  "devDependencies": {
+    "jsdom": "31.3.0"
+  }
+}
